@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazi - Onboarding</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #EEF4FF, #F5F7FA);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .phone {
+      width: 360px;
+      height: 780px;
+      background: #111;
+      border-radius: 42px;
+      padding: 14px;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+    }
+
+    .screen {
+      background: #F5F7FA;
+      border-radius: 30px;
+      height: 100%;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .top {
+      margin-bottom: 30px;
+    }
+
+    .step {
+      font-size: 0.8rem;
+      color: #7B8591;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      line-height: 1.2;
+      color: #1B1F27;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #6D7683;
+      font-size: 0.95rem;
+    }
+
+    .form {
+      margin-top: 30px;
+    }
+
+    .input {
+      background: white;
+      border-radius: 16px;
+      padding: 16px;
+      font-size: 1rem;
+      border: none;
+      width: 100%;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.04);
+      margin-bottom: 20px;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+
+    .checkbox input {
+      margin-top: 4px;
+    }
+
+    .checkbox span {
+      line-height: 1.4;
+    }
+
+    .checkbox strong {
+      color: #2D7FF9;
+    }
+
+    .bottom {
+      margin-top: auto;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 16px;
+      border-radius: 18px;
+      border: none;
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+      color: white;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 20px 40px rgba(45,127,249,0.25);
+    }
+
+    .progress {
+      height: 6px;
+      border-radius: 10px;
+      background: #E2E8F0;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      width: 33%;
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+  <div class="screen">
+
+    <div class="top">
+      <div class="progress"><span></span></div>
+
+      <div class="step">Paso 1 de 3</div>
+      <h1>¿Cómo te llamas?</h1>
+      <p>Usaremos tu nombre para identificar tus reservas y mantener todo seguro.</p>
+
+      <div class="form">
+        <input class="input" type="text" placeholder="Nombre completo">
+
+        <label class="checkbox">
+          <input type="checkbox">
+          <span>
+            Acepto los <strong>términos y condiciones</strong> y la política de privacidad.
+          </span>
+        </label>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <button class="btn">Continuar</button>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

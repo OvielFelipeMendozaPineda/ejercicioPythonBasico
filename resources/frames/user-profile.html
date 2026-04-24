@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fazi Perfil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #e9eef5;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .phone {
+      width: 390px;
+      height: 844px;
+      background: #111;
+      border-radius: 48px;
+      padding: 16px;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+    }
+
+    .screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 34px;
+      background: #F5F7FA;
+      overflow: hidden;
+      position: relative;
+      padding: 28px 22px 24px;
+    }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      color: #7C8798;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+
+    .profile-header {
+      background: linear-gradient(135deg, #1C5FD4, #2D7FF9, #53B4FF);
+      border-radius: 32px;
+      padding: 28px 24px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .profile-header::after {
+      content: '';
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.12);
+      top: -40px;
+      right: -40px;
+    }
+
+    .profile-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .avatar {
+      width: 74px;
+      height: 74px;
+      border-radius: 24px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .profile-info h2 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .profile-info p {
+      color: rgba(255,255,255,0.85);
+      font-size: 0.9rem;
+    }
+
+    .stats-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .stat-box {
+      flex: 1;
+      background: rgba(255,255,255,0.12);
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .stat-box span {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.8);
+    }
+
+    .section-title {
+      font-size: 1rem;
+      color: #7C8798;
+      font-weight: 700;
+      margin-bottom: 14px;
+      margin-left: 4px;
+    }
+
+    .menu-group {
+      margin-bottom: 24px;
+    }
+
+    .menu-card {
+      background: white;
+      border-radius: 24px;
+      padding: 8px;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+    }
+
+    .menu-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 14px;
+      border-bottom: 1px solid #EEF2F7;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+
+    .menu-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 16px;
+      background: rgba(45,127,249,0.12);
+      color: #2D7FF9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .menu-left strong {
+      display: block;
+      color: #1B1F27;
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+
+    .menu-left span {
+      color: #7C8798;
+      font-size: 0.8rem;
+    }
+
+    .arrow {
+      color: #A5AFBD;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .logout {
+      background: rgba(255,80,80,0.08);
+      color: #E14D4D;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <div class="screen">
+
+      <div class="status-bar">
+        <span>9:41</span>
+        <span>100%</span>
+      </div>
+
+      <div class="profile-header">
+        <div class="profile-top">
+          <div class="avatar">F</div>
+
+          <div class="profile-info">
+            <h2>Felipe</h2>
+            <p>felipe@email.com</p>
+          </div>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <strong>12</strong>
+            <span>Servicios</span>
+          </div>
+
+          <div class="stat-box">
+            <strong>4.9</strong>
+            <span>Rating</span>
+          </div>
+
+          <div class="stat-box">
+            <strong>3</strong>
+            <span>Favoritos</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-group">
+        <div class="section-title">Mi cuenta</div>
+
+        <div class="menu-card">
+          <div class="menu-item">
+            <div class="menu-left">
+              <div class="icon-box">📍</div>
+              <div>
+                <strong>Direcciones</strong>
+                <span>Casa, oficina y más</span>
+              </div>
+            </div>
+            <div class="arrow">›</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-left">
+              <div class="icon-box">💳</div>
+              <div>
+                <strong>Métodos de pago</strong>
+                <span>Tarjetas y efectivo</span>
+              </div>
+            </div>
+            <div class="arrow">›</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-left">
+              <div class="icon-box">🗂</div>
+              <div>
+                <strong>Historial</strong>
+                <span>Servicios anteriores</span>
+              </div>
+            </div>
+            <div class="arrow">›</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-group">
+        <div class="section-title">Soporte</div>
+
+        <div class="menu-card">
+          <div class="menu-item">
+            <div class="menu-left">
+              <div class="icon-box">❓</div>
+              <div>
+                <strong>Ayuda</strong>
+                <span>Preguntas frecuentes</span>
+              </div>
+            </div>
+            <div class="arrow">›</div>
+          </div>
+
+          <div class="menu-item">
+            <div class="menu-left">
+              <div class="icon-box">⚙️</div>
+              <div>
+                <strong>Configuración</strong>
+                <span>Notificaciones y privacidad</span>
+              </div>
+            </div>
+            <div class="arrow">›</div>
+          </div>
+
+          <div class="menu-item logout">
+            <div class="menu-left">
+              <div class="icon-box logout">⎋</div>
+              <div>
+                <strong>Cerrar sesión</strong>
+                <span>Salir de tu cuenta</span>
+              </div>
+            </div>
+            <div class="arrow">›</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

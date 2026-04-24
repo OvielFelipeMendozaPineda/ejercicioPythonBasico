@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fazi - Login</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+body{background:linear-gradient(135deg,#EEF4FF,#F5F7FA);display:flex;justify-content:center;align-items:center;height:100vh;}
+.phone{width:360px;height:780px;background:#111;border-radius:42px;padding:14px;}
+.screen{background:#F5F7FA;border-radius:30px;height:100%;padding:26px;display:flex;flex-direction:column;justify-content:space-between;}
+
+h1{font-size:1.8rem;color:#1B1F27;}
+p{color:#6D7683;margin-top:8px;}
+
+.input{
+margin-top:30px;
+background:white;
+padding:16px;
+border-radius:16px;
+font-size:1.2rem;
+border:none;
+box-shadow:0 8px 16px rgba(0,0,0,0.04);
+}
+
+.btn{
+margin-top:auto;
+padding:16px;
+border:none;
+border-radius:18px;
+background:linear-gradient(135deg,#2D7FF9,#53B4FF);
+color:white;
+font-weight:700;
+font-size:1rem;
+}
+</style>
+</head>
+<body>
+
+<div class="phone">
+<div class="screen">
+
+<div>
+<h1>Ingresa tu número</h1>
+<p>Te enviaremos un código de verificación</p>
+
+<input class="input" placeholder="+57 300 123 4567">
+</div>
+
+<button class="btn">Continuar</button>
+
+</div>
+</div>
+
+</body>
+</html>

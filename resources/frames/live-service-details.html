@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{
+background:#EEF4FF;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.phone{
+width:360px;
+height:780px;
+background:#111;
+border-radius:42px;
+padding:14px;
+}
+
+.screen{
+background:#F7F9FC;
+border-radius:30px;
+height:100%;
+padding:20px;
+overflow:auto;
+}
+
+/* HEADER */
+.header{
+margin-bottom:18px;
+}
+
+.title{
+font-size:1.4rem;
+font-weight:800;
+}
+
+.subtitle{
+font-size:0.9rem;
+color:#6D7683;
+margin-top:4px;
+}
+
+/* CARD BASE */
+.card{
+background:white;
+border-radius:18px;
+padding:16px;
+margin-bottom:14px;
+box-shadow:0 8px 18px rgba(0,0,0,0.05);
+}
+
+/* ROW */
+.row{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+}
+
+.label{
+color:#6D7683;
+font-size:0.85rem;
+}
+
+.value{
+font-weight:600;
+}
+
+/* TASKER */
+.tasker{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.avatar{
+width:52px;
+height:52px;
+border-radius:50%;
+background:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952') center/cover;
+}
+
+.name{
+font-weight:700;
+}
+
+.meta{
+font-size:0.8rem;
+color:#6D7683;
+}
+
+/* BUTTONS */
+.actions{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+.btn{
+flex:1;
+padding:14px;
+border:none;
+border-radius:14px;
+font-weight:600;
+font-size:0.9rem;
+}
+
+.primary{
+background:#2D7FF9;
+color:white;
+}
+
+.secondary{
+background:#EEF2F6;
+}
+
+.danger{
+background:#FFECEC;
+color:#D92D20;
+}
+
+/* FOOTER ACTION */
+.footer{
+margin-top:10px;
+}
+
+.full{
+width:100%;
+padding:16px;
+border-radius:16px;
+border:none;
+font-weight:700;
+background:#FFECEC;
+color:#D92D20;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+<div class="screen">
+
+<!-- HEADER -->
+<div class="header">
+  <div class="title">Detalle del servicio</div>
+  <div class="subtitle">Limpieza hogar · En camino</div>
+</div>
+
+<!-- SERVICE INFO -->
+<div class="card">
+  <div class="row">
+    <div class="label">Fecha</div>
+    <div class="value">Mañana</div>
+  </div>
+  <div class="row">
+    <div class="label">Hora</div>
+    <div class="value">9:00 AM</div>
+  </div>
+  <div class="row">
+    <div class="label">Dirección</div>
+    <div class="value">Cra 12 #34-56</div>
+  </div>
+  <div class="row">
+    <div class="label">Vivienda</div>
+    <div class="value">Apto 502 · Mediano</div>
+  </div>
+</div>
+
+<!-- TASKER -->
+<div class="card">
+  <div class="tasker">
+    <div class="avatar"></div>
+    <div>
+      <div class="name">Ana Martínez</div>
+      <div class="meta">⭐ 4.9 · 120 servicios</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn secondary">Llamar</button>
+    <button class="btn primary">WhatsApp</button>
+  </div>
+</div>
+
+<!-- PAYMENT -->
+<div class="card">
+  <div class="row">
+    <div class="label">Método de pago</div>
+    <div class="value">Efectivo</div>
+  </div>
+  <div class="row">
+    <div class="label">Servicio</div>
+    <div class="value">$50k</div>
+  </div>
+  <div class="row">
+    <div class="label">Tarifa</div>
+    <div class="value">$5k</div>
+  </div>
+  <div class="row">
+    <div class="label">Total</div>
+    <div class="value">$55k</div>
+  </div>
+</div>
+
+<!-- SUPPORT / ACTIONS -->
+<div class="card">
+  <div class="actions">
+    <button class="btn secondary">Soporte</button>
+    <button class="btn danger">Reprogramar</button>
+  </div>
+</div>
+
+<!-- CANCEL -->
+<div class="footer">
+  <button class="full">Cancelar servicio</button>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

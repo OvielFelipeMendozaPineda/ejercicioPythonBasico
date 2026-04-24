@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{
+background:#EEF4FF;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.phone{
+width:360px;
+height:780px;
+background:#111;
+border-radius:42px;
+padding:14px;
+}
+
+.screen{
+background:#F7F9FC;
+border-radius:30px;
+height:100%;
+padding:20px;
+overflow:auto;
+}
+
+/* HEADER */
+.header{
+margin-bottom:18px;
+}
+
+.title{
+font-size:1.5rem;
+font-weight:800;
+}
+
+.subtitle{
+font-size:0.9rem;
+color:#6D7683;
+margin-top:4px;
+}
+
+/* ACTIVE SERVICE */
+.active-card{
+background:linear-gradient(135deg,#2D7FF9,#53B4FF);
+border-radius:22px;
+padding:18px;
+color:white;
+margin-bottom:20px;
+position:relative;
+overflow:hidden;
+}
+
+.active-card::after{
+content:'';
+position:absolute;
+right:-40px;
+top:-40px;
+width:120px;
+height:120px;
+background:rgba(255,255,255,0.15);
+border-radius:50%;
+}
+
+.active-title{
+font-size:1.2rem;
+font-weight:800;
+}
+
+.active-sub{
+font-size:0.9rem;
+opacity:0.9;
+margin-top:4px;
+}
+
+.badge{
+display:inline-block;
+margin-top:10px;
+padding:6px 10px;
+border-radius:999px;
+background:rgba(255,255,255,0.2);
+font-size:0.75rem;
+}
+
+/* SECTION */
+.section{
+margin-top:16px;
+}
+
+.section-title{
+font-size:1rem;
+font-weight:700;
+margin-bottom:10px;
+}
+
+/* CARD */
+.card{
+background:white;
+border-radius:18px;
+padding:16px;
+margin-bottom:10px;
+box-shadow:0 8px 18px rgba(0,0,0,0.05);
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.name{
+font-weight:700;
+}
+
+.meta{
+font-size:0.8rem;
+color:#6D7683;
+margin-top:4px;
+}
+
+/* STATUS CHIP */
+.status{
+padding:6px 10px;
+border-radius:999px;
+font-size:0.75rem;
+font-weight:600;
+}
+
+.pending{background:#FFF4E5;color:#D9822B;}
+.scheduled{background:#E8F3FF;color:#2D7FF9;}
+.done{background:#E8F7ED;color:#2E9B57;}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+<div class="screen">
+
+<!-- HEADER -->
+<div class="header">
+  <div class="title">Tus servicios</div>
+  <div class="subtitle">Gestiona tus reservas</div>
+</div>
+
+<!-- ACTIVE -->
+<div class="active-card">
+  <div class="active-title">Ana Martínez</div>
+  <div class="active-sub">En camino · llega en 10 min</div>
+  <div class="active-sub">Limpieza hogar</div>
+  <div class="badge">Servicio activo</div>
+</div>
+
+<!-- PENDING -->
+<div class="section">
+  <div class="section-title">Pendientes</div>
+
+  <div class="card">
+    <div class="row">
+      <div class="name">Carlos Pérez</div>
+      <div class="status pending">Esperando</div>
+    </div>
+    <div class="meta">Mañana · 9:00 AM</div>
+  </div>
+</div>
+
+<!-- SCHEDULED -->
+<div class="section">
+  <div class="section-title">Agendados</div>
+
+  <div class="card">
+    <div class="row">
+      <div class="name">Laura Gómez</div>
+      <div class="status scheduled">Confirmado</div>
+    </div>
+    <div class="meta">Viernes · 2:00 PM</div>
+  </div>
+</div>
+
+<!-- HISTORY -->
+<div class="section">
+  <div class="section-title">Historial</div>
+
+  <div class="card">
+    <div class="row">
+      <div class="name">Limpieza hogar</div>
+      <div class="status done">Completado</div>
+    </div>
+    <div class="meta">Hace 2 días</div>
+  </div>
+
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

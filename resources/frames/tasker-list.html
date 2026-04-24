@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taskers</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{background:#EEF4FF;display:flex;justify-content:center;align-items:center;height:100vh;}
+
+.phone{width:360px;height:780px;background:#111;border-radius:42px;padding:14px;}
+.screen{background:#F7F9FC;border-radius:30px;height:100%;overflow:auto;padding:18px;}
+
+.header h1{font-size:1.5rem;font-weight:800;}
+.header p{font-size:0.9rem;color:#6D7683;margin-bottom:16px;}
+
+.card{
+background:white;
+border-radius:22px;
+overflow:hidden;
+margin-bottom:16px;
+box-shadow:0 12px 25px rgba(0,0,0,0.06);
+}
+
+.card img{
+width:100%;
+height:140px;
+object-fit:cover;
+}
+
+.card-body{
+padding:14px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.name{
+font-weight:700;
+font-size:1rem;
+}
+
+.rating{
+font-size:0.8rem;
+color:#FFB800;
+}
+
+.meta{
+font-size:0.8rem;
+color:#6D7683;
+margin-top:4px;
+}
+
+.price{
+margin-top:8px;
+font-weight:700;
+color:#2D7FF9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+<div class="screen">
+
+<div class="header">
+  <h1>Limpieza disponible</h1>
+  <p>Profesionales cerca de ti</p>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+  <div class="card-body">
+    <div class="row">
+      <div class="name">Ana Martínez</div>
+      <div class="rating">⭐ 4.9</div>
+    </div>
+    <div class="meta">+120 servicios · 2 km</div>
+    <div class="price">$25k / hora</div>
+  </div>
+</div>
+
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac">
+  <div class="card-body">
+    <div class="row">
+      <div class="name">Carlos Pérez</div>
+      <div class="rating">⭐ 4.7</div>
+    </div>
+    <div class="meta">+80 servicios · 3 km</div>
+    <div class="price">$22k / hora</div>
+  </div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

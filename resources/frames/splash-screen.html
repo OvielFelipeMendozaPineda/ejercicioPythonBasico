@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fazi Splash Screen</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e9eef5;
+      padding: 40px;
+    }
+
+    .phone {
+      width: 340px;
+      height: 700px;
+      background: #111;
+      border-radius: 42px;
+      padding: 14px;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+      position: relative;
+    }
+
+    .screen {
+      width: 100%;
+      height: 100%;
+      border-radius: 30px;
+      overflow: hidden;
+      position: relative;
+      background: linear-gradient(135deg, #1C5FD4 0%, #2D7FF9 45%, #53B4FF 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .background-glow {
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      filter: blur(10px);
+    }
+
+    .background-glow.top {
+      top: -60px;
+      right: -60px;
+    }
+
+    .background-glow.bottom {
+      bottom: -80px;
+      left: -80px;
+      width: 320px;
+      height: 320px;
+    }
+
+    .logo-wrapper {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-circle {
+      width: 92px;
+      height: 92px;
+      border: 4px solid white;
+      border-radius: 50%;
+      position: relative;
+      margin-bottom: 28px;
+      backdrop-filter: blur(8px);
+      background: rgba(255,255,255,0.05);
+    }
+
+    .logo-circle::before {
+      content: '';
+      position: absolute;
+      width: 22px;
+      height: 12px;
+      border-left: 4px solid white;
+      border-bottom: 4px solid white;
+      transform: rotate(-45deg);
+      left: 29px;
+      top: 30px;
+    }
+
+    .logo-text {
+      color: white;
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .tagline {
+      color: rgba(255,255,255,0.82);
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+    }
+
+    .loader-container {
+      position: absolute;
+      bottom: 80px;
+      width: 120px;
+      height: 6px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .loader {
+      width: 50%;
+      height: 100%;
+      background: white;
+      border-radius: 999px;
+      animation: loading 1.8s infinite ease-in-out;
+    }
+
+    @keyframes loading {
+      0% {
+        transform: translateX(-100%);
+      }
+      50% {
+        transform: translateX(120%);
+      }
+      100% {
+        transform: translateX(220%);
+      }
+    }
+
+    .status-bar {
+      position: absolute;
+      top: 18px;
+      left: 24px;
+      right: 24px;
+      display: flex;
+      justify-content: space-between;
+      color: rgba(255,255,255,0.85);
+      font-size: 0.8rem;
+      font-weight: 600;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <div class="screen">
+
+      <div class="status-bar">
+        <span>9:41</span>
+        <span>100%</span>
+      </div>
+
+      <div class="background-glow top"></div>
+      <div class="background-glow bottom"></div>
+
+      <div class="logo-wrapper">
+        <div class="logo-circle"></div>
+        <div class="logo-text">Fazi</div>
+        <div class="tagline">Así de fácil</div>
+      </div>
+
+      <div class="loader-container">
+        <div class="loader"></div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

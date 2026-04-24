@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazi - Vivienda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #EEF4FF, #F5F7FA);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .phone {
+      width: 360px;
+      height: 780px;
+      background: #111;
+      border-radius: 42px;
+      padding: 14px;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+    }
+
+    .screen {
+      background: #F5F7FA;
+      border-radius: 30px;
+      height: 100%;
+      padding: 26px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .top {
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .progress {
+      height: 6px;
+      border-radius: 10px;
+      background: #E2E8F0;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+    }
+
+    .step {
+      font-size: 0.8rem;
+      color: #7B8591;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      color: #1B1F27;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #6D7683;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-size: 0.9rem;
+      color: #7B8591;
+      margin-bottom: 10px;
+    }
+
+    .options {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      flex: 1 1 calc(50% - 6px);
+      min-width: 140px;
+      background: white;
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .card.active {
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+      color: white;
+    }
+
+    .card-icon {
+      font-size: 1.4rem;
+    }
+
+    .card span {
+      font-size: 0.95rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .bottom {
+      margin-top: 10px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 16px;
+      border-radius: 18px;
+      border: none;
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+      color: white;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 20px 40px rgba(45,127,249,0.25);
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+  <div class="screen">
+
+    <div class="top">
+      <div class="progress"><span></span></div>
+
+      <div class="step">Paso 3 de 3</div>
+      <h1>Tu vivienda</h1>
+      <p>Esto nos ayuda a estimar mejor el tiempo y el precio del servicio.</p>
+
+      <!-- Tipo -->
+      <div class="section">
+        <div class="section-title">Tipo de vivienda</div>
+        <div class="options">
+          <div class="card">
+            <div class="card-icon">🏢</div>
+            <span>Apartamento</span>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🏠</div>
+            <span>Casa</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tamaño -->
+      <div class="section">
+        <div class="section-title">Tamaño</div>
+        <div class="options">
+          <div class="card">
+            <div class="card-icon">🟢</div>
+            <span>Pequeño</span>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🟡</div>
+            <span>Mediano</span>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🔵</div>
+            <span>Grande</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <button class="btn">Finalizar</button>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

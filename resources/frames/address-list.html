@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+body{background:#EEF4FF;display:flex;justify-content:center;align-items:center;height:100vh;}
+.phone{width:360px;height:780px;background:#111;border-radius:42px;padding:14px;}
+.screen{background:#F7F9FC;border-radius:30px;height:100%;padding:20px;display:flex;flex-direction:column;}
+
+.header{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.title{font-size:1.3rem;font-weight:800;}
+
+.card{
+background:white;
+padding:16px;
+border-radius:18px;
+margin-bottom:12px;
+box-shadow:0 8px 18px rgba(0,0,0,0.05);
+}
+
+.name{font-weight:700;}
+.meta{font-size:0.8rem;color:#6D7683;margin-top:4px;}
+
+.btn{
+margin-top:auto;
+background:linear-gradient(135deg,#2D7FF9,#53B4FF);
+color:white;
+border:none;
+padding:16px;
+border-radius:16px;
+font-weight:700;
+}
+</style>
+</head>
+<body>
+<div class="phone">
+<div class="screen">
+
+<div class="header">
+  <div class="title">Direcciones</div>
+</div>
+
+<div class="card">
+  <div class="name">Casa</div>
+  <div class="meta">Cra 12 #34-56 · Apto 502</div>
+</div>
+
+<div class="card">
+  <div class="name">Oficina</div>
+  <div class="meta">Calle 90 #10-20</div>
+</div>
+
+<button class="btn">Agregar nueva dirección</button>
+
+</div>
+</div>
+</body>
+</html>

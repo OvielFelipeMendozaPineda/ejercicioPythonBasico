@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{
+background:#EEF4FF;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.phone{
+width:360px;
+height:780px;
+background:#111;
+border-radius:42px;
+padding:14px;
+}
+
+.screen{
+background:#F7F9FC;
+border-radius:30px;
+height:100%;
+display:flex;
+flex-direction:column;
+padding:20px;
+}
+
+/* HEADER */
+.header{
+margin-bottom:20px;
+}
+
+.status-title{
+font-size:1.6rem;
+font-weight:800;
+}
+
+.status-sub{
+margin-top:6px;
+color:#6D7683;
+}
+
+/* TASKER */
+.tasker{
+display:flex;
+align-items:center;
+gap:14px;
+background:white;
+padding:14px;
+border-radius:18px;
+box-shadow:0 8px 18px rgba(0,0,0,0.05);
+}
+
+.avatar{
+width:54px;
+height:54px;
+border-radius:50%;
+background:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952') center/cover;
+}
+
+.tasker-name{
+font-weight:700;
+}
+
+.tasker-meta{
+font-size:0.8rem;
+color:#6D7683;
+margin-top:2px;
+}
+
+/* TIMELINE */
+.timeline{
+margin-top:24px;
+padding-left:10px;
+}
+
+.step{
+display:flex;
+align-items:flex-start;
+gap:14px;
+position:relative;
+margin-bottom:26px;
+}
+
+/* LINE */
+.step::before{
+content:'';
+position:absolute;
+left:5px;
+top:14px;
+width:2px;
+height:100%;
+background:#E4E7EC;
+}
+
+/* LAST STEP no line */
+.step:last-child::before{
+display:none;
+}
+
+/* DOT */
+.dot{
+width:12px;
+height:12px;
+border-radius:50%;
+margin-top:4px;
+z-index:2;
+background:#D0D5DD;
+}
+
+.done{background:#2E9B57;}
+.active{background:#2D7FF9;}
+
+/* TEXT */
+.step-title{
+font-weight:600;
+}
+
+.step-sub{
+font-size:0.8rem;
+color:#6D7683;
+margin-top:2px;
+}
+
+/* ACTIONS */
+.actions{
+margin-top:auto;
+display:flex;
+gap:12px;
+}
+
+.btn{
+flex:1;
+padding:16px;
+border:none;
+border-radius:16px;
+font-weight:600;
+}
+
+.secondary{
+background:#EEF2F6;
+}
+
+.primary{
+background:#2D7FF9;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+<div class="screen">
+
+<!-- HEADER -->
+<div class="header">
+  <div class="status-title">En camino</div>
+  <div class="status-sub">Llega en 10 minutos</div>
+</div>
+
+<!-- TASKER -->
+<div class="tasker">
+  <div class="avatar"></div>
+  <div>
+    <div class="tasker-name">Ana Martínez</div>
+    <div class="tasker-meta">⭐ 4.9 · 120 servicios</div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<div class="timeline">
+
+  <div class="step">
+    <div class="dot done"></div>
+    <div>
+      <div class="step-title">Solicitud aceptada</div>
+      <div class="step-sub">Hace unos minutos</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot active"></div>
+    <div>
+      <div class="step-title">En camino</div>
+      <div class="step-sub">Llegada estimada 10 min</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot"></div>
+    <div>
+      <div class="step-title">En servicio</div>
+      <div class="step-sub">Limpieza en progreso</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="dot"></div>
+    <div>
+      <div class="step-title">Finalizado</div>
+      <div class="step-sub">Pago al terminar</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ACTIONS -->
+<div class="actions">
+  <button class="btn secondary">Contactar</button>
+  <button class="btn primary">Ver detalles</button>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

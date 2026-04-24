@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazi - Dirección</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #EEF4FF, #F5F7FA);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .phone {
+      width: 360px;
+      height: 780px;
+      background: #111;
+      border-radius: 42px;
+      padding: 14px;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.25);
+    }
+
+    .screen {
+      background: #F5F7FA;
+      border-radius: 30px;
+      height: 100%;
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .top {
+      margin-bottom: 20px;
+    }
+
+    .progress {
+      height: 6px;
+      border-radius: 10px;
+      background: #E2E8F0;
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      width: 66%;
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+    }
+
+    .step {
+      font-size: 0.8rem;
+      color: #7B8591;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      color: #1B1F27;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #6D7683;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .select {
+      background: white;
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.04);
+      font-size: 0.95rem;
+      color: #1B1F27;
+      cursor: pointer;
+    }
+
+    .select span {
+      color: #98A2B3;
+    }
+
+    .arrow {
+      font-size: 0.8rem;
+      color: #98A2B3;
+    }
+
+    .input-row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .input {
+      flex: 1;
+      background: white;
+      border-radius: 16px;
+      padding: 14px;
+      border: none;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.04);
+      font-size: 0.95rem;
+    }
+
+    .input-small {
+      width: 90px;
+    }
+
+    .input-full {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 16px;
+      border-radius: 18px;
+      border: none;
+      background: linear-gradient(135deg, #2D7FF9, #53B4FF);
+      color: white;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 20px 40px rgba(45,127,249,0.25);
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+  <div class="screen">
+
+    <div class="top">
+      <div class="progress"><span></span></div>
+
+      <div class="step">Paso 2 de 3</div>
+      <h1>¿Dónde es el servicio?</h1>
+      <p>Necesitamos tu dirección para asignarte el mejor profesional cercano.</p>
+
+      <div class="field">
+        <div class="select">
+          <span>Selecciona departamento</span>
+          <div class="arrow">▼</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="select">
+          <span>Selecciona ciudad</span>
+          <div class="arrow">▼</div>
+        </div>
+      </div>
+
+      <div class="field input-row">
+        <input class="input" placeholder="Calle">
+        <input class="input input-small" placeholder="#">
+      </div>
+
+      <input class="input input-full" placeholder="Detalles (apt, torre, etc)">
+    </div>
+
+    <button class="btn">Continuar</button>
+
+  </div>
+</div>
+
+</body>
+</html>

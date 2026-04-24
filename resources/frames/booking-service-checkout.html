@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{
+background:#EEF4FF;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.phone{
+width:360px;
+height:780px;
+background:#111;
+border-radius:42px;
+padding:14px;
+}
+
+.screen{
+position:relative; /* clave para modal interno */
+background:#F7F9FC;
+border-radius:30px;
+height:100%;
+padding:20px;
+display:flex;
+flex-direction:column;
+overflow:hidden;
+}
+
+.content{
+overflow:auto;
+}
+
+/* TITLE */
+h1{
+font-size:1.4rem;
+font-weight:800;
+margin-bottom:14px;
+}
+
+/* SERVICE */
+.service-card{
+background:linear-gradient(135deg,#2D7FF9,#53B4FF);
+border-radius:20px;
+padding:16px;
+color:white;
+margin-bottom:18px;
+}
+
+.main{font-size:1.2rem;font-weight:800;}
+.sub{font-size:0.9rem;opacity:0.9;margin-top:4px;}
+.small{font-size:0.8rem;opacity:0.8;margin-top:6px;}
+
+/* PAYMENT */
+.section-title{
+font-size:0.9rem;
+font-weight:700;
+margin-bottom:10px;
+color:#6D7683;
+}
+
+.payment-card{
+background:white;
+border-radius:18px;
+padding:14px;
+margin-bottom:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 6px 14px rgba(0,0,0,0.04);
+cursor:pointer;
+}
+
+.payment-left{
+display:flex;
+gap:10px;
+align-items:center;
+}
+
+.icon{
+width:40px;
+height:40px;
+border-radius:12px;
+background:#EEF4FF;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.active{
+border:2px solid #2D7FF9;
+}
+
+/* SUMMARY */
+.summary{
+margin-top:auto;
+padding-top:12px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+margin-bottom:6px;
+font-size:0.9rem;
+}
+
+.total{
+font-weight:800;
+font-size:1.1rem;
+margin-top:6px;
+}
+
+/* ACTIONS */
+.actions{
+display:flex;
+gap:10px;
+margin-top:14px;
+}
+
+.btn{
+flex:1;
+padding:16px;
+border:none;
+border-radius:18px;
+font-weight:700;
+font-size:0.95rem;
+}
+
+.cancel{
+background:#E4E7EC;
+color:#1B1F27;
+}
+
+.reserve{
+background:linear-gradient(135deg,#2D7FF9,#53B4FF);
+color:white;
+}
+
+/* MODAL (contenido dentro del screen) */
+.modal{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.35);
+display:none;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.modal-content{
+background:white;
+padding:20px;
+border-radius:18px;
+width:100%;
+max-width:300px;
+text-align:center;
+}
+
+.modal-buttons{
+display:flex;
+gap:10px;
+margin-top:14px;
+}
+
+.modal button{
+flex:1;
+padding:12px;
+border:none;
+border-radius:12px;
+font-weight:600;
+}
+
+.confirm{background:#2D7FF9;color:white;}
+.back{background:#E4E7EC;}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+<div class="screen">
+
+<div class="content">
+
+<h1>Confirmar reserva</h1>
+
+<div class="service-card">
+  <div class="main">Ana Martínez</div>
+  <div class="sub">Mañana · 9:00 AM</div>
+  <div class="small">Limpieza hogar</div>
+</div>
+
+<div class="section-title">Método de pago</div>
+
+<div class="payment-card active" onclick="select(this)">
+  <div class="payment-left">
+    <div class="icon">💵</div>
+    <div>Efectivo</div>
+  </div>
+  ✔️
+</div>
+
+<div class="payment-card" onclick="select(this)">
+  <div class="payment-left">
+    <div class="icon">💳</div>
+    <div>Tarjeta</div>
+  </div>
+</div>
+
+<div class="payment-card" onclick="select(this)">
+  <div class="payment-left">
+    <div class="icon">📱</div>
+    <div>Nequi</div>
+  </div>
+</div>
+
+<div class="summary">
+  <div class="row"><span>Servicio</span><span>$50k</span></div>
+  <div class="row"><span>Tarifa</span><span>$5k</span></div>
+  <div class="row total"><span>Total</span><span>$55k</span></div>
+</div>
+
+<div class="actions">
+  <button class="btn cancel" onclick="openCancel()">Cancelar</button>
+  <button class="btn reserve" onclick="openReserve()">Reservar</button>
+</div>
+
+</div>
+
+<!-- MODAL RESERVA -->
+<div class="modal" id="reserveModal">
+  <div class="modal-content">
+    <h3>¿Confirmar reserva?</h3>
+    <p>Se enviará la solicitud al profesional</p>
+    <div class="modal-buttons">
+      <button class="back" onclick="closeModal()">Volver</button>
+      <button class="confirm">Confirmar</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL CANCEL -->
+<div class="modal" id="cancelModal">
+  <div class="modal-content">
+    <h3>¿Cancelar?</h3>
+    <p>Perderás el progreso</p>
+    <div class="modal-buttons">
+      <button class="back" onclick="closeModal()">Seguir</button>
+      <button class="confirm">Sí, cancelar</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<script>
+function select(el){
+  document.querySelectorAll('.payment-card').forEach(c=>c.classList.remove('active'));
+  el.classList.add('active');
+}
+
+function openReserve(){
+  document.getElementById('reserveModal').style.display='flex';
+}
+
+function openCancel(){
+  document.getElementById('cancelModal').style.display='flex';
+}
+
+function closeModal(){
+  document.querySelectorAll('.modal').forEach(m=>m.style.display='none');
+}
+</script>
+
+</body>
+</html>
